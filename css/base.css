@@ -1,0 +1,65 @@
+/* ============================================================
+   base.css — 리셋, CSS 변수, 공통 레이아웃
+   ============================================================ */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:Arial,"Noto Sans KR","Malgun Gothic",sans-serif;
+  color:#111;
+  background:#fff;
+}
+a{text-decoration:none;color:inherit}
+button{font:inherit;background:none}
+img{display:block;max-width:100%}
+
+:root{
+  --content:1262px;
+  --line:#e7e7e7;
+  --brown:#76553f;
+}
+
+.wrap{
+  width:min(var(--content),calc(100% - 48px));
+  margin:0 auto;
+}
+
+.main{
+  padding-top:22px;
+}
+
+.circle-btn{
+  width:31px;
+  height:31px;
+  border:1px solid #c8c8c8;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#8f8f8f;
+  cursor:pointer;
+  background:#fff;
+  padding:0;
+}
+.circle-btn:hover{
+  border-color:#999;
+  color:#555;
+}
+.circle-btn.pause{
+  font-size:11px;
+  letter-spacing:-1px;
+}
+
+.badge-placeholder{
+  visibility:hidden;
+  pointer-events:none;
+}
+
+.delivery-label{
+  display:inline-block;
+  margin-top:9px;
+  padding:4px 7px;
+  border:1px solid #aaa;
+  background:#fff;
+  font-size:10px;
+  color:#555;
+}

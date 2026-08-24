@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ORGA Whole Foods</title>
+<link rel="stylesheet" href="./css/base.css"/>
+<link rel="stylesheet" href="./css/header.css"/>
+<link rel="stylesheet" href="./css/slider.css"/>
+<link rel="stylesheet" href="./css/products.css"/>
+<link rel="stylesheet" href="./css/best.css"/>
+<link rel="stylesheet" href="./css/footer.css"/>
+<link rel="stylesheet" href="./css/responsive.css"/>
+</head>
+<body>
+<header class="site-header">
+<div class="wrap">
+<div class="header-top">
+<div class="brand-group">
+<a class="orga-logo" href="#">
+          ORGA
+          <small>WHOLE FOODS</small>
+</a>
+<div class="brand-links">
+          풀무원  |  <b>올가</b>  |  풀무원헬스케어
+        </div>
+</div>
+<label class="search-box">
+<input aria-label="검색어 입력" type="text"/>
+<img alt="검색" src="./img/icon/serch_icon.png"/>
+</label>
+<nav class="member-links">
+<a href="#">로그인</a>
+<a href="#">회원가입</a>
+<a href="#">고객센터</a>
+</nav>
+</div>
+<div class="header-bottom">
+<nav class="main-nav">
+<a class="category-menu" href="#">
+<span class="hamburger"></span>
+<span>카테고리</span>
+</a>
+<a href="#">전단행사</a>
+<a href="#">인기상품</a>
+<a href="#">매장배송</a>
+<a href="#">산지직송</a>
+<a href="#">올가이야기</a>
+</nav>
+<div class="header-icons">
+<a href="#"><img alt="마이페이지" src="./img/icon/person_icon.png"/></a>
+<a href="#"><img alt="알림" src="./img/icon/bell_icon.png"/></a>
+<a href="#"><img alt="장바구니" src="./img/icon/cart_icon.png"/></a>
+</div>
+</div>
+</div>
+</header>
+<main class="main">
+<div class="wrap">
+<section aria-label="메인 배너" class="slider-window">
+<div class="slider-track" id="sliderTrack">
+<a class="slide" href="#"><img alt="슬라이드 1" src="./img/slider/01.png"/></a>
+<a class="slide" href="#"><img alt="슬라이드 2" src="./img/slider/02.png"/></a>
+<a class="slide" href="#"><img alt="슬라이드 3" src="./img/slider/03.png"/></a>
+<a class="slide" href="#"><img alt="슬라이드 4" src="./img/slider/04.png"/></a>
+<a class="slide" href="#"><img alt="슬라이드 5" src="./img/slider/05.png"/></a>
+<a class="slide" href="#"><img alt="슬라이드 6" src="./img/slider/06.png"/></a>
+<a class="slide" href="#"><img alt="슬라이드 7" src="./img/slider/07.png"/></a>
+<a class="slide" href="#"><img alt="슬라이드 8" src="./img/slider/08.png"/></a>
+</div>
+</section>
+<div class="slider-controls">
+<button aria-label="이전 슬라이드" class="circle-btn" id="prevBtn">‹</button>
+<span class="counter"><b id="currentNum">1</b> / 8</span>
+<button aria-label="다음 슬라이드" class="circle-btn" id="nextBtn">›</button>
+<button aria-label="자동재생 정지" class="circle-btn pause" id="pauseBtn">Ⅱ</button>
+</div>
+<section aria-label="상품 카테고리" class="category-list">
+<a class="category-item" href="#"><img alt="" src="./img/category_list/01.png"/><span>올가단독</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/02.png"/><span>과일</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/03.png"/><span>채소</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/04.png"/><span>쌀·견과</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/05.png"/><span>정육·달걀</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/06.png"/><span>수산</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/07.png"/><span>국·반찬</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/08.png"/><span>간편식</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/09.png"/><span>간식·음료</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/10.png"/><span>양념·오일</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/11.png"/><span>건강식품</span></a>
+<a class="category-item" href="#"><img alt="" src="./img/category_list/12.png"/><span>생활·뷰티</span></a>
+</section>
+<div class="after-categories"></div>
+</div>
+<section class="client-products">
+<div class="wrap">
+<div class="client-head">
+<div class="client-title">
+<h2>고객님만을 위한 이 상품</h2>
+<div class="client-sub">
+<span class="ai">#AI</span>
+<span>취향 비슷한 고객들이 구매한 상품 추천 드려요</span>
+</div>
+</div>
+<a class="client-more" href="#">더보기 <span>›</span></a>
+</div>
+<div class="client-product-grid">
+<article class="client-card">
+<div class="client-image">
+<img alt="블루베리가 들어간 샌드웨이퍼" src="./img/client_product/01.jpg"/>
+</div>
+<div class="client-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="client-badge badge-placeholder">PLACEHOLDER</span><div class="client-brand">올가</div>
+<div class="client-name">블루베리가 들어간 샌드웨이퍼 (32g)</div>
+<div class="client-price">4,200원</div>
+<div class="client-unit">(10g당 1,313원)</div>
+<div class="client-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>415</span>
+</div>
+</article>
+<article class="client-card">
+<div class="client-image">
+<img alt="프리미엄 참송이버섯 선물세트" src="./img/client_product/02.jpg"/>
+</div>
+<div class="client-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="client-badge">BEST</span>
+<div class="client-brand">올가</div>
+<div class="client-name">[산지직송] 프리미엄 참송이버섯 선물세트(친환경,500g) (500g)</div>
+<div class="client-price"><span class="discount">35%</span>130,000원</div>
+<div class="client-unit">(100g당 26,000원)</div>
+<div class="client-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.9</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>23</span>
+</div>
+<span class="delivery-label">무료배송</span>
+</article>
+<article class="client-card">
+<div class="client-image">
+<img alt="파래 김자반" src="./img/client_product/03.jpg"/>
+</div>
+<div class="client-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="client-badge">BEST</span>
+<div class="client-brand">올가</div>
+<div class="client-name">ORGA 바삭하고 고소한 파래 김자반 (50g)</div>
+<div class="client-price"><span class="discount">33%</span>3,200원</div>
+<div class="client-unit">(10g당 640원)</div>
+<div class="client-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.9</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>1,631</span>
+</div>
+</article>
+<article class="client-card">
+<div class="client-image">
+<img alt="현미 국산쑥 모나카" src="./img/client_product/04.jpg"/>
+</div>
+<div class="client-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="client-badge">BEST</span>
+<div class="client-brand">올가</div>
+<div class="client-name">현미 국산쑥 모나카(소비기한:26/09/11) (13g×8개)</div>
+<div class="client-price"><span class="discount">37%</span>3,300원</div>
+<div class="client-unit">(10g당 317원)</div>
+<div class="client-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>761</span>
+</div>
+</article>
+<article class="client-card">
+<div class="client-image">
+<img alt="얇은피 새우만두" src="./img/client_product/05.jpg"/>
+</div>
+<div class="client-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="client-badge">BEST</span>
+<div class="client-brand">올가</div>
+<div class="client-name">얇은피 새우만두 (480g)</div>
+<div class="client-price"><span class="discount">40%</span>7,500원</div>
+<div class="client-unit">(100g당 1,563원)</div>
+<div class="client-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>437</span>
+</div>
+<span class="best-label">골라담아할인</span>
+</article>
+</div>
+<div class="client-carousel-nav">
+<button aria-label="추천상품 이전" class="circle-btn">‹</button>
+<button aria-label="추천상품 다음" class="circle-btn">›</button>
+</div>
+</div>
+</section>
+<section class="discount-products">
+<div class="wrap">
+<h2 class="discount-title">올가 할인 특가</h2>
+<div class="discount-grid">
+<article class="discount-card">
+<div class="discount-image">
+<img alt="행복 사과 배 혼합세트" src="./img/discount_product/01.jpg"/>
+</div>
+<div class="discount-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="discount-badge badge-placeholder">PLACEHOLDER</span><div class="discount-brand">올가</div>
+<div class="discount-name">행복 사과/배 혼합세트(저탄소/GAP) (5kg)</div>
+<div class="discount-price"><span class="discount-rate">23%</span>130,000원</div>
+<div class="discount-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.4</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>65</span>
+</div>
+</article>
+<article class="discount-card">
+<div class="discount-image">
+<img alt="법성포 굴비세트" src="./img/discount_product/02.jpg"/>
+</div>
+<div class="discount-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="discount-badge badge-placeholder">PLACEHOLDER</span><div class="discount-brand">올가</div>
+<div class="discount-name">[산지직송]법성포 굴비세트 9호 (950g)</div>
+<div class="discount-price"><span class="discount-rate">20%</span>95,000원</div>
+<div class="discount-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>75</span>
+</div>
+<span class="delivery-label">무료배송</span>
+</article>
+<article class="discount-card">
+<div class="discount-image">
+<img alt="참향 홍삼정" src="./img/discount_product/03.jpg"/>
+</div>
+<div class="discount-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="discount-badge">BEST</span>
+<div class="discount-brand">올가</div>
+<div class="discount-name">참향 홍삼정 (10gx60포)</div>
+<div class="discount-price"><span class="discount-rate">55%</span>58,300원</div>
+<div class="discount-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.7</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>191</span>
+</div>
+</article>
+<article class="discount-card">
+<div class="discount-image">
+<img alt="복숭아 병조림 선물세트" src="./img/discount_product/04.jpg"/>
+</div>
+<div class="discount-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="discount-badge">BEST</span>
+<div class="discount-brand">올가</div>
+<div class="discount-name">복숭아 병조림 선물세트 (백도/황도) (450gx2병)</div>
+<div class="discount-price"><span class="discount-rate">20%</span>36,000원</div>
+<div class="discount-unit">(100g당 4,000원)</div>
+<div class="discount-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.9</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>78</span>
+</div>
+</article>
+<article class="discount-card">
+<div class="discount-image">
+<img alt="매실 오미자청 선물세트" src="./img/discount_product/05.jpg"/>
+</div>
+<div class="discount-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="discount-badge">NEW</span>
+<div class="discount-brand">올가</div>
+<div class="discount-name">매실&amp;오미자청 선물세트 (330gx2개)</div>
+<div class="discount-price"><span class="discount-rate">13%</span>51,330원</div>
+<div class="discount-unit">(10g당 778원)</div>
+</article>
+</div>
+<div class="discount-nav">
+<button aria-label="할인 특가 이전" class="circle-btn">‹</button>
+<button aria-label="할인 특가 다음" class="circle-btn">›</button>
+</div>
+</div>
+</section>
+<section class="ad-gift-section">
+<div class="wrap">
+<div class="ad-row">
+<a class="ad-card" href="#">
+<img alt="엄선상품 착한가격 ORGA 알뜰장보기" src="./img/advertisement/01.jpg"/>
+</a>
+<a class="ad-card" href="#">
+<img alt="놓치면 아쉬운 할인 혜택 ORGA 전단행사" src="./img/advertisement/02.jpg"/>
+</a>
+</div>
+<div class="gift-head">
+<div class="gift-title-wrap">
+<h2>바쁘기 전에 미리 준비하는</h2>
+<p>2026년 추석 선물세트 사전예약!</p>
+</div>
+<a class="gift-more" href="#">더보기 <span>›</span></a>
+</div>
+<div class="gift-grid">
+<article class="gift-card">
+<div class="gift-image">
+<img alt="유기농 원목재배 표고혼합세트" src="./img/gift_product/gift01.jpg"/>
+</div>
+<div class="gift-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="gift-badge">BEST</span>
+<div class="gift-brand">올가</div>
+<div class="gift-name">[산지직송]유기농 원목재배 표고혼합세트 1호</div>
+<div class="gift-price"><span class="discount">23%</span>99,000원</div>
+<div class="gift-unit">(100g당 33,000원)</div>
+<div class="gift-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>5</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>5</span>
+</div>
+</article>
+<article class="gift-card">
+<div class="gift-image">
+<img alt="행복 사과세트" src="./img/gift_product/gift02.jpg"/>
+</div>
+<div class="gift-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="gift-badge badge-placeholder">PLACEHOLDER</span><div class="gift-brand">올가</div>
+<div class="gift-name">행복 사과세트(저탄소/GAP) (3.3kg)</div>
+<div class="gift-price"><span class="discount">25%</span>89,000원</div>
+<div class="gift-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.7</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>14</span>
+</div>
+</article>
+<article class="gift-card">
+<div class="gift-image">
+<img alt="법성포 굴비세트 9호" src="./img/gift_product/gift03.jpg"/>
+</div>
+<div class="gift-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="gift-badge badge-placeholder">PLACEHOLDER</span><div class="gift-brand">올가</div>
+<div class="gift-name">[산지직송]법성포 굴비세트 9호 (950g)</div>
+<div class="gift-price"><span class="discount">20%</span>95,000원</div>
+<div class="gift-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>75</span>
+</div>
+</article>
+<article class="gift-card">
+<div class="gift-image">
+<img alt="건어물세트 1호" src="./img/gift_product/gift04.jpg"/>
+</div>
+<div class="gift-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="gift-badge badge-placeholder">PLACEHOLDER</span><div class="gift-brand">올가</div>
+<div class="gift-name">건어물세트 1호</div>
+<div class="gift-price"><span class="discount">28%</span>79,000원</div>
+<div class="gift-unit">(100g당 17,556원)</div>
+</article>
+<article class="gift-card">
+<div class="gift-image">
+<img alt="조미료 종합 선물세트" src="./img/gift_product/gift05.jpg"/>
+</div>
+<div class="gift-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="gift-badge badge-placeholder">PLACEHOLDER</span><div class="gift-brand">올가</div>
+<div class="gift-name">조미료 종합 선물세트</div>
+<div class="gift-price">80,000원</div>
+<div class="gift-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>4</span>
+</div>
+</article>
+</div>
+<div class="gift-nav">
+<button aria-label="추석 선물 이전" class="circle-btn">‹</button>
+<button aria-label="추석 선물 다음" class="circle-btn">›</button>
+</div>
+</div>
+</section>
+<section class="md-products">
+<div class="wrap">
+<div class="md-head">
+<h2>MD 추천상품</h2>
+<a class="md-more" href="#">더보기 <span>›</span></a>
+</div>
+<a class="md-banner" href="#">
+<img alt="한입 가득, 맛의 보따리" src="./img/md_prodcut/01.jpg"/>
+</a>
+<div class="md-grid">
+<article class="md-card">
+<div class="md-image">
+<img alt="무항생제 삼겹살세트" src="./img/md_prodcut/02.jpg"/>
+</div>
+<div class="md-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="md-badge">BEST</span>
+<div class="md-brand">올가</div>
+<div class="md-name">[산지직송]도축 4일 무항생제 삼겹살세트 800g</div>
+<div class="md-price">48,900원</div>
+<div class="md-unit">(100g당 6,113원)</div>
+<div class="md-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>28</span>
+</div>
+</article>
+<article class="md-card">
+<div class="md-image">
+<img alt="전통 쌈장" src="./img/md_prodcut/03.jpg"/>
+</div>
+<div class="md-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="md-badge badge-placeholder">PLACEHOLDER</span><div class="md-brand">올가</div>
+<div class="md-name">전통 쌈장 (500g)</div>
+<div class="md-price">22,500원</div>
+<div class="md-unit">(100g당 4,500원)</div>
+<div class="md-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.7</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>370</span>
+</div>
+</article>
+<article class="md-card">
+<div class="md-image">
+<img alt="상추와 깻잎쌈" src="./img/md_prodcut/05.jpg"/>
+</div>
+<div class="md-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="md-badge">BEST</span>
+<div class="md-brand">올가</div>
+<div class="md-name">상추&amp;깻잎쌈(친환경) (100g)</div>
+<div class="md-price">4,900원</div>
+<div class="md-unit">(100g당 4,900원)</div>
+<div class="md-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.7</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>17</span>
+</div>
+</article>
+<article class="md-card">
+<div class="md-image">
+<img alt="지중해의 카놀라유를 넣은 참치" src="./img/md_prodcut/04.jpg"/>
+</div>
+<div class="md-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="md-badge badge-placeholder">PLACEHOLDER</span><div class="md-brand">올가</div>
+<div class="md-name">지중해의 카놀라유를 넣은 깔끔한 참치 (150g)</div>
+<div class="md-price">5,500원</div>
+<div class="md-unit">(100g당 3,667원)</div>
+<div class="md-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>1,186</span>
+</div>
+</article>
+<article class="md-card">
+<div class="md-image">
+<img alt="청상추" src="./img/md_prodcut/06.jpg"/>
+</div>
+<div class="md-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<span class="md-badge">BEST</span>
+<div class="md-brand">올가</div>
+<div class="md-name">청상추(친환경) (100g)</div>
+<div class="md-price">4,900원</div>
+<div class="md-unit">(100g당 4,900원)</div>
+<div class="md-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>5</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>4</span>
+</div>
+</article>
+</div>
+<div class="md-nav">
+<button aria-label="MD 추천 이전" class="circle-btn">‹</button>
+<button aria-label="MD 추천 다음" class="circle-btn">›</button>
+</div>
+</div>
+</section>
+<section class="new-products">
+<div class="wrap">
+<div class="new-head">
+<h2><span class="star">☆</span>NEW, 제일 먼저 만나는 신상품</h2>
+<a class="new-more" href="#">더보기 <span>›</span></a>
+</div>
+<div class="new-grid">
+<article class="new-card">
+<div class="new-main-image">
+<img alt="유기농 국산 볶음 서리태 메인 이미지" src="./img/new_product/01.jpg"/>
+</div>
+<div class="new-bottom">
+<div class="new-thumb">
+<img alt="유기농 국산 볶음 서리태 상품 이미지" src="./img/new_product/04.jpg"/>
+</div>
+<div class="new-info">
+<div class="new-brand">올가</div>
+<div class="new-name">유기농 국산 볶음 서리태 (190g)</div>
+<div class="new-price">12,900원</div>
+<div class="new-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>16</span>
+</div>
+</div>
+</div>
+</article>
+<article class="new-card">
+<div class="new-main-image">
+<img alt="유기농 국산 볶음 약콩 메인 이미지" src="./img/new_product/02.jpg"/>
+</div>
+<div class="new-bottom">
+<div class="new-thumb">
+<img alt="유기농 국산 볶음 약콩 상품 이미지" src="./img/new_product/05.jpg"/>
+</div>
+<div class="new-info">
+<div class="new-brand">올가</div>
+<div class="new-name">유기농 국산 볶음 약콩 (145g)</div>
+<div class="new-price">12,900원</div>
+<div class="new-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.9</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>17</span>
+</div>
+</div>
+</div>
+</article>
+<article class="new-card">
+<div class="new-main-image">
+<img alt="진한 치킨스톡 메인 이미지" src="./img/new_product/03.jpg"/>
+</div>
+<div class="new-bottom">
+<div class="new-thumb">
+<img alt="진한 치킨스톡 상품 이미지" src="./img/new_product/06.jpg"/>
+</div>
+<div class="new-info">
+<div class="new-brand">올가</div>
+<div class="new-name">진한 치킨스톡 (230g)</div>
+<div class="new-price">9,900원</div>
+<div class="new-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>5</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>44</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+<div class="new-nav">
+<button aria-label="신상품 이전" class="circle-btn">‹</button>
+<button aria-label="신상품 다음" class="circle-btn">›</button>
+</div>
+</div>
+</section>
+<section class="best-products">
+<div class="wrap">
+<h2 class="best-title">🏅베스트 상품 추천</h2>
+<div class="best-tabs">
+<div class="best-tab-arrow">‹</div>
+<a class="best-tab active" href="javascript:void(0)">
+<img alt="전체" src="./img/best_icon/01.png"/>
+<span>전체</span>
+</a>
+<a class="best-tab" href="javascript:void(0)">
+<img alt="올가 단독" src="./img/best_icon/02.png"/>
+<span>올가 단독</span>
+</a>
+<a class="best-tab" href="javascript:void(0)">
+<img alt="선물세트" src="./img/best_icon/03.png"/>
+<span>선물세트</span>
+</a>
+<a class="best-tab" href="javascript:void(0)">
+<img alt="과일" src="./img/best_icon/04.png"/>
+<span>과일</span>
+</a>
+<a class="best-tab" href="javascript:void(0)">
+<img alt="채소" src="./img/best_icon/05.png"/>
+<span>채소</span>
+</a>
+<a class="best-tab" href="javascript:void(0)">
+<img alt="쌀 견과" src="./img/best_icon/06.png"/>
+<span>쌀 견과</span>
+</a>
+<a class="best-tab" href="javascript:void(0)">
+<img alt="정육 달걀" src="./img/best_icon/07.png"/>
+<span>정육 달걀</span>
+</a>
+<a class="best-tab" href="javascript:void(0)">
+<img alt="수산" src="./img/best_icon/08.png"/>
+<span>수산</span>
+</a>
+<div class="best-tab-arrow">›</div>
+</div>
+<div class="best-grid">
+<article class="best-card">
+<div class="best-rank">01_</div>
+<div class="best-image">
+<img alt="우리콩 생나또" src="./img/best_product/01.jpg"/>
+</div>
+<div class="best-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<div class="best-brand">올가</div>
+<div class="best-name">나토키나제가 살아있는 우리콩 생나또(99g) (49.5gx2개입)</div>
+<div class="best-price"><span class="discount">33%</span>2,600원</div>
+<div class="best-unit">(100g당 2,626원)</div>
+<div class="best-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>4,281</span>
+</div>
+<span class="best-label">골라담아할인</span>
+</article>
+<article class="best-card">
+<div class="best-rank">02_</div>
+<div class="best-image">
+<img alt="맥반석구이 오징어" src="./img/best_product/02.jpg"/>
+</div>
+<div class="best-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<div class="best-brand">올가</div>
+<div class="best-name">맥반석구이 오징어 60g</div>
+<div class="best-price"><span class="discount">30%</span>6,900원</div>
+<div class="best-unit">(100g당 11,500원)</div>
+<div class="best-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>1,448</span>
+</div>
+</article>
+<article class="best-card">
+<div class="best-rank">03_</div>
+<div class="best-image">
+<img alt="찐밤 그대로" src="./img/best_product/03.jpg"/>
+</div>
+<div class="best-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<div class="best-brand">올가</div>
+<div class="best-name">찐밤 그대로 (80g)</div>
+<div class="best-price"><span class="discount">30%</span>3,800원</div>
+<div class="best-unit">(100g당 4,750원)</div>
+<div class="best-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>523</span>
+</div>
+</article>
+<article class="best-card">
+<div class="best-rank">04_</div>
+<div class="best-image">
+<img alt="구운 계란" src="./img/best_product/04.jpg"/>
+</div>
+<div class="best-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<div class="best-brand">올가</div>
+<div class="best-name">동물복지인증 유정란으로 만든 구운 계란 (10입)</div>
+<div class="best-price">11,900원</div>
+<div class="best-unit">(100g당 3,400원)</div>
+<div class="best-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>8,464</span>
+</div>
+</article>
+<article class="best-card">
+<div class="best-rank">05_</div>
+<div class="best-image">
+<img alt="파래 김자반" src="./img/best_product/05.jpg"/>
+</div>
+<div class="best-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<div class="best-brand">올가</div>
+<div class="best-name">ORGA 바삭하고 고소한 파래 김자반 (50g)</div>
+<div class="best-price"><span class="discount">33%</span>3,200원</div>
+<div class="best-unit">(10g당 640원)</div>
+<div class="best-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.9</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>1,631</span>
+</div>
+</article>
+</div>
+<div class="best-grid best-grid-second">
+<article class="best-card">
+<div class="best-rank">06_</div>
+<div class="best-image">
+<img alt="그래놀라 Oat &amp; Nut" src="./img/best_product/06.jpg"/>
+</div>
+<div class="best-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<div class="best-brand">올가</div>
+<div class="best-name">그래놀라 Oat &amp; Nut (25g)</div>
+<div class="best-price"><span class="discount">30%</span>2,030원</div>
+<div class="best-unit">(100g당 8,120원)</div>
+<div class="best-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.9</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>65</span>
+</div>
+</article>
+<article class="best-card">
+<div class="best-rank">07_</div>
+<div class="best-image">
+<img alt="얇은피 새우만두" src="./img/best_product/07.jpg"/>
+</div>
+<div class="best-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<div class="best-brand">올가</div>
+<div class="best-name">얇은피 새우만두 (480g)</div>
+<div class="best-price"><span class="discount">40%</span>7,500원</div>
+<div class="best-unit">(100g당 1,563원)</div>
+<div class="best-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>437</span>
+</div>
+<span class="best-label">골라담아할인</span>
+</article>
+<article class="best-card">
+<div class="best-rank">08_</div>
+<div class="best-image">
+<img alt="샌드웨이퍼 3종" src="./img/best_product/08.jpg"/>
+</div>
+<div class="best-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<div class="best-brand">올가</div>
+<div class="best-name">샌드웨이퍼 3종 (딸기&amp;요거트&amp;블루베리) (32gx3개)</div>
+<div class="best-price"><span class="discount">30%</span>8,820원</div>
+<div class="best-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>5,444</span>
+</div>
+</article>
+<article class="best-card">
+<div class="best-rank">09_</div>
+<div class="best-image">
+<img alt="무항생제 한우 불고기" src="./img/best_product/09.jpg"/>
+</div>
+<div class="best-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<div class="best-brand">올가</div>
+<div class="best-name">[산지직송] 무항생제 1+ 한우 불고기 (200g)</div>
+<div class="best-price"><span class="discount">30%</span>13,900원</div>
+<div class="best-unit">(100g당 6,950원)</div>
+<div class="best-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.8</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>186</span>
+</div>
+<span class="best-label">무료배송</span>
+</article>
+<article class="best-card">
+<div class="best-rank">10_</div>
+<div class="best-image">
+<img alt="총각김치" src="./img/best_product/10.jpg"/>
+</div>
+<div class="best-actions">
+<img alt="찜" src="./img/icon/01_heart_icon.png"/>
+<img alt="장바구니 담기" src="./img/icon/02_add_cart.png"/>
+</div>
+<div class="best-brand">올가</div>
+<div class="best-name">5가지 국산 채소와 고춧가루로 만든 총각김치 (1.5kg)</div>
+<div class="best-price"><span class="discount">50%</span>10,950원</div>
+<div class="best-unit">(100g당 730원)</div>
+<div class="best-meta">
+<img alt="" src="./img/icon/04_star_icon.png"/>
+<span>4.7</span>
+<img alt="" src="./img/icon/03_chat_bubble_icon.png"/>
+<span>470</span>
+</div>
+</article>
+</div>
+<div class="best-more-wrap">
+<a class="best-more-button" href="#">베스트 상품 더 보기 ›</a>
+</div>
+</div>
+</section>
+</main>
+<script src="./js/main.js"></script>
+<footer class="site-footer">
+<div class="wrap">
+<nav class="footer-menu">
+<a href="#">회사소개</a>
+<a href="#">풀무원이야기</a>
+<a class="active" href="#">개인정보처리방침</a>
+<a href="#">이용약관</a>
+<a href="#">임직원 인증</a>
+<a href="#">상품입점상담</a>
+</nav>
+<div class="footer-content">
+<div class="footer-left">
+<img alt="Pulmuone" class="footer-pulmuone" src="./img/footage/footer-pulmuone.svg"/>
+<div class="footer-cert-list">
+<img alt="ESCROW INIPAY" src="./img/footage/01.png"/>
+<img alt="KCP" src="./img/footage/02.jpg"/>
+<img alt="소비자중심" src="./img/footage/03.jpg"/>
+</div>
+<div class="footer-note">
+          이니시스 결제 시스템과 에스크로 서비스<br/>
+          (결제대금예치업 등록번호 : 02-006-00012)<br/>
+          를 통해 안전거래를 보장하고 있습니다.
+        </div>
+</div>
+<div class="footer-company">
+<strong>(주)풀무원</strong>
+<p>대표자 : 이우봉 | 주소 : 서울 강남구 광평로 280 (수서동), (주) 풀무원</p>
+<p>사업자등록번호 : 315-81-01744 <span class="linklike">사업자 정보확인</span> | 통신판매업신고 : 제2019-서울강남-02379호</p>
+<p>건강기능식품 신고 : 제2019-016813호 | 호스팅 제공자 : (주)풀무원</p>
+<p style="margin-top:15px;">(주)풀무원은 통신판매중개자이며 통신판매의 당사자가 아닙니다. (주)풀무원은 상품, 거래정보 및 거래에<br/>대하여 책임을 지지 않습니다.</p>
+<p>Copyright ⓒ Pulmuone co.,Ltd All Rights Reserved. · Last updated 2026.08.24</p>
+</div>
+<div class="footer-support">
+<p>고객기쁨센터 <span class="footer-phone">080-022-0086</span><span class="footer-kakao">카카오톡상담</span></p>
+<p>이메일 : pmocs_02@pulmuone.com</p>
+<p>평일 : 09:00 - 18:00 | 점심시간 : 12:00 - 13:00</p>
+<div class="footer-links-bottom">
+<a href="#">고객기쁨센터 바로가기</a><span>›</span>
+<a href="#">공지사항</a><span>›</span>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>

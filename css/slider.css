@@ -1,0 +1,43 @@
+/* ============================================================
+   slider.css — 메인 배너 슬라이더
+   ============================================================ */
+.slider-window{
+  overflow:hidden;
+  width:100%;
+}
+
+.slider-track{
+  display:flex;
+  gap:18px;
+  transition:transform .5s ease;
+  will-change:transform;
+}
+
+.slide{
+  flex:0 0 calc((100% - 36px)/3);
+  aspect-ratio:404/385;
+  overflow:hidden;
+  background:#f3f0eb;
+}
+
+.slide img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.slider-controls{
+  height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  color:#777;
+  font-size:13px;
+}
+
+.counter{
+  width:43px;
+  text-align:center;
+  color:#777;
+}

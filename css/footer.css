@@ -1,0 +1,27 @@
+/* ============================================================
+   footer.css — 사이트 푸터
+   ============================================================ */
+.site-footer{background:#f7f7f7;padding:24px 0 34px;color:#aaa;font-size:12px}
+
+.footer-menu{display:flex;align-items:center;gap:30px;margin-bottom:42px;white-space:nowrap}
+.footer-menu a{color:#aaa}
+.footer-menu a.active{color:#111;font-weight:700}
+
+.footer-content{display:grid;grid-template-columns:210px 1fr 360px;gap:34px;align-items:start}
+.footer-left{min-width:0}
+.footer-pulmuone{width:120px;height:auto;opacity:.25;margin-bottom:20px}
+.footer-cert-list{display:flex;align-items:center;gap:10px;margin-bottom:13px}
+.footer-cert-list img{width:48px;height:48px;object-fit:contain}
+.footer-note{font-size:10px;line-height:1.6;color:#aaa}
+
+.footer-company strong{color:#111;font-size:15px}
+.footer-company p{margin:6px 0;line-height:1.45}
+.footer-company .linklike{color:#555;text-decoration:underline}
+
+.footer-support{color:#aaa}
+.footer-support p{margin:4px 0;line-height:1.5}
+.footer-phone{color:#111;font-size:20px;font-weight:800;margin-left:6px}
+.footer-kakao{display:inline-block;margin-left:8px;padding:5px 10px;border-radius:13px;background:#ffe500;color:#111;font-size:11px;font-weight:700}
+.footer-links-bottom{margin-top:12px;color:#111;font-size:12px}
+.footer-links-bottom a{text-decoration:underline}
+.footer-links-bottom span{margin:0 7px}

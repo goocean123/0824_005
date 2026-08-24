@@ -1,0 +1,163 @@
+/* ============================================================
+   header.css — 사이트 헤더, 검색바, 네비게이션
+   ============================================================ */
+.site-header{
+  height:138px;
+  border-bottom:1px solid var(--line);
+  background:#fff;
+}
+
+.header-top{
+  height:79px;
+  display:grid;
+  grid-template-columns:360px 1fr 280px;
+  align-items:center;
+  column-gap:28px;
+}
+
+.brand-group{
+  display:flex;
+  align-items:center;
+  gap:24px;
+  min-width:0;
+}
+
+.orga-logo{
+  width:68px;
+  flex:0 0 auto;
+  line-height:1;
+  color:#2f2a20;
+  font-weight:800;
+  letter-spacing:-1.6px;
+  font-size:25px;
+}
+.orga-logo small{
+  display:block;
+  margin-top:3px;
+  color:#7e8f28;
+  font-size:7px;
+  letter-spacing:.1px;
+  font-weight:700;
+}
+
+.brand-links{
+  font-size:12px;
+  color:#aaa;
+  white-space:nowrap;
+}
+.brand-links b{
+  color:#222;
+  font-weight:700;
+}
+
+.search-box{
+  width:390px;
+  max-width:100%;
+  height:42px;
+  margin:0 auto;
+  border:1px solid #8d684e;
+  border-radius:24px;
+  position:relative;
+  display:flex;
+  align-items:center;
+  padding:0 42px 0 18px;
+}
+.search-box input{
+  width:100%;
+  border:0;
+  outline:0;
+  background:transparent;
+  font-size:14px;
+}
+.search-box img{
+  position:absolute;
+  right:17px;
+  width:22px;
+  height:22px;
+  object-fit:contain;
+}
+
+.member-links{
+  display:flex;
+  justify-content:flex-end;
+  gap:25px;
+  font-size:12px;
+  white-space:nowrap;
+}
+
+.header-bottom{
+  height:59px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.main-nav{
+  display:flex;
+  align-items:center;
+  gap:45px;
+}
+.main-nav a{
+  font-size:14px;
+  font-weight:700;
+  white-space:nowrap;
+}
+.category-menu{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.hamburger{
+  width:16px;
+  height:12px;
+  position:relative;
+  display:inline-block;
+  border-top:2px solid #111;
+  border-bottom:2px solid #111;
+}
+.hamburger:after{
+  content:"";
+  position:absolute;
+  left:0;right:0;
+  top:4px;
+  border-top:2px solid #111;
+}
+
+.header-icons{
+  display:flex;
+  align-items:center;
+  gap:25px;
+}
+.header-icons img{
+  width:24px;
+  height:24px;
+  object-fit:contain;
+}
+
+.category-list{
+  width:1090px;
+  max-width:100%;
+  margin:3px auto 0;
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  gap:16px;
+  align-items:start;
+}
+
+.category-item{
+  text-align:center;
+  font-size:12px;
+  color:#222;
+  white-space:nowrap;
+}
+.category-item img{
+  width:66px;
+  height:66px;
+  margin:0 auto 10px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.after-categories{
+  height:98px;
+}
